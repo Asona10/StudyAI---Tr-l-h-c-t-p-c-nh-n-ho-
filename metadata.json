@@ -1,0 +1,6 @@
+{
+  "name": "Socratia — AI Learning Assistant",
+  "description": "Trợ lý học tập AI theo phương pháp Socratic, hỗ trợ RAG trên tài liệu, tạo Flashcards, Quiz, Pomodoro và phân tích tiến độ học tập.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
